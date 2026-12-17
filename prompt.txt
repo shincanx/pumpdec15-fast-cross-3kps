@@ -1,0 +1,6 @@
+[BUILDER make.fun — Pump.fun Dec15 e2, deadline 17:40 WIB 17 Des, Force_Last]
+Builder, JANGAN bundle/submit (koordinator finisher). Slug: u-bryanphan-pump-fun-6h-paper-sprint-dec-15-9d39e815. Force_Last: hanya selesaikan build+repo kalau grade-local dev TERBUKTI lebih baik dari e1 kita; kalau tidak, jangan push repo, laporkan metrik.
+Verifikasi API via node ~/workspace/makefun/makefun-api.mjs GET: competition, requirements, entry-fee, quota(entries_made, can_submit; jangan kalau >=3/berbayar), leaderboard (baris shincanx e1 + zona bayar). Jangan baca kode entry lama.
+Kit FRESH https://make.fun/c/<slug>/kit → ~/workspace/makefun/pumpdec15-e2-<rand4>-kitdl, init ~/workspace/makefun/pumpdec15-e2-<rand4>. Flag→karantina rebuild nol. Iterasi grade-local beberapa putaran terukur, hindari schedule-overfit, catat metrik vs e1 vs zona bayar.
+Kalau terbukti: tulis→jalanin/grade-local→EDIT→jalanin→commit, README 3 badge LIVE slug ter-link bounty, prompt.txt, repo publik baru shincanx/<unik> (create-repo kena 403 rate limit: tunggu 2-3 menit retry maks 3x lalu handoff tanpa repo), gh-flow seed/push/about/verify, guard PASS.
+Handoff judul/workdir/kitdir/repo/commit/metrik dev vs e1 vs zona/quota/guard/karantina atau alasan tidak build.
